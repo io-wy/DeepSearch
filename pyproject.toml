@@ -1,0 +1,17 @@
+[project]
+name = "deepsearch"
+version = "0.1.0"
+description = "DeepSearch — Single-agent deep research with OpenAgents SDK"
+requires-python = ">=3.11"
+dependencies = [
+    "io-openagent-sdk",
+    "ddgs>=9.0",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = ["E501"]
